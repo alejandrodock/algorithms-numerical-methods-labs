@@ -1,0 +1,17 @@
+# Compiled outputs
+*.exe
+*.out
+*.o
+*.class
+*.jar
+__pycache__/
+*.pyc
+.venv/
+
+# IDE & KiCad temp
+.vscode/
+.idea/
+*.bak
+*.lck
+.DS_Store
+Thumbs.db
