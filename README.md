@@ -25,6 +25,7 @@ Generated directly from the implemented root-finding (**Bisection** vs. **False 
 | **03** | [`03-numerical-methods-python/`](03-numerical-methods-python/) | Python | Root-finding (**Bisection**, **False Position**), linear solvers (**Gaussian Elimination**, **Gauss–Jordan**, **Gauss–Seidel**), interpolation, and numerical integration (**Gaussian Quadrature**) |
 | **04** | [`04-numerical-methods-matlab/`](04-numerical-methods-matlab/) | MATLAB / Octave | Matrix methods and numerical engineering scripts |
 | **05** | [`05-analog-electronics-kicad-pcb/`](05-analog-electronics-kicad-pcb/) | KiCad | Schematic and PCB layout for an undergraduate analog electronics lab project |
+| **06** | [`data-structures-java/`](data-structures-java/) | Java (Swing / OOP) | Linear & circular **queues**, **stacks**, **singly / circular / doubly circular linked lists**, and **recursion** laboratories with GUI forms |
 
 ---
 
